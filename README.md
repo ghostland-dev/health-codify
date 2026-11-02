@@ -69,4 +69,10 @@ Health-Codify is a cross-platform desktop application developed using FreePascal
 
 **Conclusion:**
 Health-Codify is an essential tool for developers who want to manage their time effectively and maintain a healthy work routine. By combining time tracking, break reminders, and health tips, this app helps users stay productive while taking care of their well-being. With its cross-platform capabilities and development in FreePascal, Health-Codify ensures that you can work smarter and healthier, no matter what operating system you use.
- 
+
+## Author
+
+**Ismail.M**, Software Engineer & DevOps
+
+- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
+- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
